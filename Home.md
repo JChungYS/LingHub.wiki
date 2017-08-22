@@ -3,7 +3,7 @@ Welcome to the LingHub wiki!
 This is to share my very rough linguistic research data:
 
 
-## Writing system for Sign language
+## Notation for Sign language
  
 1. Sutton Signwriting or just SignWriting (cable of describing all the movement and spacial relations)
 
