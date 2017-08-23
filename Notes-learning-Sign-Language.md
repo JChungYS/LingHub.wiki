@@ -25,4 +25,8 @@ This is a page, I share my questions and experience of my sharing sign language.
 14. What are the existing notation system for SL or general human gesture? Can we develop something like GSS -- Global Sign Symbol notation as a Sign franca(cf. Lingua franca) as a global/international communication mean? Can we using GSS 
 to communicate between robot and human?
 
-15. Can we have the GSS as a interlingual between the existing sign system?   
+15. Can we have the GSS as a interlingual between the existing sign system?
+
+16. Is Stokoe notation sufficient to describe Hong Kong sign language dictionary?
+
+17. What are the significance of combining shape of mouth affecting the naturalness and effectiveness of a sign language?   
