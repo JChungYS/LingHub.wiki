@@ -29,4 +29,10 @@ to communicate between robot and human?
 
 16. Is Stokoe notation sufficient to describe Hong Kong sign language dictionary?
 
-17. What are the significance of combining shape of mouth affecting the naturalness and effectiveness of a sign language?   
+17. What are the significance of combining shape of mouth affecting the naturalness and effectiveness of a sign language?
+
+18. What are the web and internet resources for sign language and deaf communities?
+
+19. In what way can we enhance the communication within the deaf community and beyond?
+
+20. What can be the cognitive and physical advantage using sign language?   
