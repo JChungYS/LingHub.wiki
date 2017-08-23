@@ -35,4 +35,6 @@ to communicate between robot and human?
 
 19. In what way can we enhance the communication within the deaf community and beyond?
 
-20. What can be the cognitive and physical advantage using sign language?   
+20. What can be the cognitive and physical advantage using sign language?
+
+21. What would be the methodology of sign language research compare with other natural language and computer language and semiology?   
